@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>视频展示</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Ma+Shan+Zheng&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/heping.css" />
+  </head>
+
+  <body>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="container">
+      <div class="nav-wrapper" id="mobileNav">
+        <nav class="nav">
+          <a href="index.html" class="nav-item">入口</a>
+          <a href="jies.html" class="nav-item">首页</a>
+          <a href="knowledge.html" class="nav-item">知识图谱</a>
+          <a href="heping.html" class="nav-item">走进非遗</a>
+          <a href="qiyuan.html" class="nav-item">起源</a>
+          <a href="long.html" class="nav-item">登录</a>
+        </nav>
+      </div>
+
+      <section class="video-section">
+        <div class="video-title">
+          <h1>走进非遗</h1>
+          <p>非遗美食文化 · 传承千年智慧</p>
+        </div>
+
+        <div class="video-container">
+          <div class="video-wrapper">
+            <div class="video-poster" id="videoPoster">
+              <div class="play-button"></div>
+              <p class="poster-text">点击播放视频</p>
+            </div>
+            <video id="mainVideo" controls preload="metadata">
+              <source src="../vd/heping.mp4" type="video/mp4" />
+              您的浏览器不支持视频播放
+            </video>
+          </div>
+          <div class="video-decoration"></div>
+        </div>
+
+        <div class="video-description" id="videoDescription">
+          <h2 class="description-title">视频简介</h2>
+          <div class="description-content">
+            <p class="description-text">
+              和平豆腐作为福建邵武和平古镇极具代表性的非遗传统美食，承载着当地数百年的饮食文化与人文记忆，凭借独特的制作工艺、地道的地方食材与醇厚的风味，成为闽北饮食文化中一颗耀眼的明珠。它不仅是当地人餐桌上的家常滋味，更是外地游客来到和平古镇必尝的特色佳肴，凝聚着一方水土的灵气与匠人们代代坚守的匠心。
+              在食材选用上，和平豆腐始终坚持就地取材，充分展现了地方物产的天然优势。制作豆腐的主要原料为和平古镇本地种植的小黄豆，这种黄豆生长在温润的山地环境中，颗粒饱满、皮薄肉实，富含蛋白质，磨出的豆浆质地细腻、豆香浓郁。同时，制作过程全程使用古镇清甜甘冽的山泉水，水质纯净无杂质，为豆腐的纯正口感奠定了基础。最为特别的是，和平豆腐摒弃了石膏、卤水等常见凝固剂，采用传承百年的“游浆”古法，以发酵而成的陈浆作为酵母，匠人手持木瓢在温热的豆浆中缓缓游动，让豆浆自然凝结成嫩白的豆腐花。这种独特工艺既保留了大豆最本真的味道，也让豆腐拥有了与众不同的质地，是当地食材与传统技艺完美结合的典范。
+              和平豆腐的历史底蕴十分深厚，其制作技艺可追溯至数百年前，在漫长的岁月中不断传承与完善，成为和平古镇饮食文化的重要符号。相传在古代，和平豆腐还曾作为地方特色贡品送入宫廷，凭借鲜嫩醇香的口感得到赞誉，也让这一民间美食声名远扬。在和平古镇的发展历程中，豆腐不仅是日常食物，更融入了民俗节庆、婚丧嫁娶等生活场景，成为当地人情感与记忆的载体。一代代匠人坚守传统工序，不简化流程、不偷换原料，让这份古老的味道得以延续至今，也让和平豆腐成为承载乡土文化、见证岁月变迁的美食名片。
+              在口感与吃法上，和平豆腐展现出丰富的可能性。新鲜制成的和平豆腐质地细嫩、软滑绵密，豆香纯正清爽，几乎没有豆腥味，用来清炖、煮汤都能凸显本味，入口温润鲜香。而经过油炸后的和平豆腐更是独具特色，外皮金黄酥脆，内部形成疏松的蜂窝状结构，韧性十足且久煮不烂，能够充分吸收汤汁的鲜味。无论是红烧、焖煮，还是搭配肉类、蔬菜同炖，油炸后的和平豆腐都能吸饱浓郁汤汁，咬下去汁水丰盈，外韧内嫩，咸香入味。在和平古镇，豆腐更是被开发出多种吃法，煎、炸、炖、酿各具风味，形成了独具特色的豆腐宴，每一种做法都彰显着这道非遗美食的魅力。
+              从地方食材到传统技艺，从历史故事到日常吃法，和平豆腐不仅是一道美味的食物，更是和平古镇文化与生活的缩影。它以质朴的原料、匠心的工艺、醇厚的味道，诉说着乡土的温情与岁月的沉淀，让人们在品尝美食的同时，也能感受到非遗文化的独特魅力与传承的珍贵意义。
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="../js/heping.js"></script>
+  </body>
+</html>

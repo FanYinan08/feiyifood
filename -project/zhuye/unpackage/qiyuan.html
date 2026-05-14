@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>起源</title>
+
+    <!-- 中文正文字体 + 毛笔标题字体 -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Ma+Shan+Zheng&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../css/qiyuan.css" />
+  </head>
+
+  <body>
+    <!-- 遮罩层 -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 汉堡菜单按钮 -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="container">
+      <!-- 顶部导航 -->
+      <div class="nav-wrapper" id="mobileNav">
+        <nav class="nav">
+          <a href="index.html" class="nav-item">入口</a>
+          <a href="jies.html" class="nav-item">首页</a>
+          <a href="knowledge.html" class="nav-item">知识图谱</a>
+          <a href="qiyuan.html" class="nav-item">起源</a>
+          <a href="long.html" class="nav-item">登录</a>
+        </nav>
+      </div>
+
+      <section id="img-one" class="img">
+        <h1>起源</h1>
+      </section>
+
+      <section class="content-one">
+        <div class="text-box">
+          <div class="cnt">
+            <h2>千年传承 · 民族食韵</h2>
+            <p>
+              谷物的馈赠为非遗美食沉淀了底色。先民以火为薪、以匠传味，依时节酿造、循古法雕琢，最初多用于祭祀礼俗与岁时节庆，风味质朴纯粹，却饱含烟火人间与岁月传承的深厚底蕴。
+            </p>
+            <p>
+              <a href="#" class="btn" data-type="history"
+                >探索 <strong>非遗</strong> <em>历史</em></a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-two">
+        <div class="text-box">
+          <div class="cnt">
+            <h2>民间烟火 · 岁月沉淀</h2>
+            <p>
+              传统美食技艺主要分为发酵与熬制两大脉络，细分为蒸制、烘烤、卤酿、拉扯塑形等多种技法。古法发酵凝练五谷本香，醇厚绵长；慢火熬煮锁住食材鲜味，风味浓郁厚重。匠人们依托世代沿袭的古法，以火为韵、以艺为承，将四时物产、农耕智慧、民俗祈愿化作一道道源远流长的舌尖珍品。每一味都沉淀着岁月的底蕴与匠人的坚守。
+            </p>
+            <p>
+              <a href="#" class="btn" data-type="skills"
+                >了解 <strong>美食</strong> <em>技艺</em></a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-three">
+        <div class="text-box">
+          <div class="cnt">
+            <h2>世界非遗 · 薪火相传</h2>
+            <p>
+              2022年，中国传统制茶技艺及其相关习俗被联合国教科文组织列入《人类非物质文化遗产代表作名录》。从江南的清雅鲜嫩到滇藏的醇厚陈香，从西湖龙井的匀整挺直到福建武夷的岩骨花香，各地茶韵异彩纷呈。如今，这门古老的食艺正以崭新的姿态走向世界，成为中华文化的一张亮丽名片，承载着民族的味觉与传承，生生不息。
+            </p>
+            <p>
+              <a href="#" class="btn" data-type="culture"
+                >传承 <strong>非遗</strong> <em>文化</em></a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="img-two" class="img">
+        <h1>非遗美食文化</h1>
+      </section>
+
+      <!-- 详情模态框 -->
+      <div class="detail-modal" id="detailModal">
+        <div class="modal-content">
+          <button class="modal-close" id="modalClose">&times;</button>
+          <div class="modal-header">
+            <h2 class="modal-title" id="modalTitle">标题</h2>
+          </div>
+          <div class="modal-body" id="modalBody">
+            <!-- 动态生成图片和文本 -->
+          </div>
+          <div class="modal-nav">
+            <button class="modal-prev" id="modalPrev">&lt;</button>
+            <span class="modal-indicator" id="modalIndicator">1 / 3</span>
+            <button class="modal-next" id="modalNext">&gt;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/qiyuan.js"></script>
+  </body>
+</html>

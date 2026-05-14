@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>家庭厨房里的非遗</title>
+    <link rel="stylesheet" href="../css/cook.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  </head>
+  <body>
+    <div class="page-header">
+      <a href="jies.html" class="back-btn"><i class="fas fa-arrow-left"></i> 返回</a>
+      <h1>🥘 家庭厨房里的非遗</h1>
+      <p class="subtitle">选择食材，发现民族非遗美食</p>
+    </div>
+
+    <div class="main-container">
+      <div class="step-indicator">
+        <div class="step active" data-step="1">
+          <span class="step-num">1</span>
+          <span class="step-text">选择食材</span>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-step="2">
+          <span class="step-num">2</span>
+          <span class="step-text">匹配美食</span>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step" data-step="3">
+          <span class="step-num">3</span>
+          <span class="step-text">观看教程</span>
+        </div>
+      </div>
+
+      <div class="content-section" id="step1">
+        <h2><i class="fas fa-carrot"></i> 菜菜们</h2>
+        <div class="ingredient-grid" id="vegetables">
+          <div class="ingredient-card" data-ingredient="白菜">
+            <div class="ingredient-icon">🥬</div>
+            <span>白菜</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="豆腐">
+            <div class="ingredient-icon">🧈</div>
+            <span>豆腐</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="土豆">
+            <div class="ingredient-icon">🥔</div>
+            <span>土豆</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="番茄">
+            <div class="ingredient-icon">🍅</div>
+            <span>番茄</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="青椒">
+            <div class="ingredient-icon">🫑</div>
+            <span>青椒</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="茄子">
+            <div class="ingredient-icon">🍆</div>
+            <span>茄子</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="萝卜">
+            <div class="ingredient-icon">🥕</div>
+            <span>萝卜</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="洋葱">
+            <div class="ingredient-icon">🧅</div>
+            <span>洋葱</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="鸡蛋">
+            <div class="ingredient-icon">🥚</div>
+            <span>鸡蛋</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="香菇">
+            <div class="ingredient-icon">🍄</div>
+            <span>香菇</span>
+          </div>
+        </div>
+
+        <h2><i class="fas fa-drumstick-bite"></i> 肉肉们</h2>
+        <div class="ingredient-grid" id="meats">
+          <div class="ingredient-card" data-ingredient="猪肉">
+            <div class="ingredient-icon">🥩</div>
+            <span>猪肉</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="牛肉">
+            <div class="ingredient-icon">🥓</div>
+            <span>牛肉</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="羊肉">
+            <div class="ingredient-icon">🍖</div>
+            <span>羊肉</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="鸡肉">
+            <div class="ingredient-icon">🍗</div>
+            <span>鸡肉</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="鱼肉">
+            <div class="ingredient-icon">🐟</div>
+            <span>鱼肉</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="虾">
+            <div class="ingredient-icon">🦐</div>
+            <span>虾</span>
+          </div>
+        </div>
+
+        <h2><i class="fas fa-egg"></i> 主食</h2>
+        <div class="ingredient-grid" id="staples">
+          <div class="ingredient-card" data-ingredient="大米">
+            <div class="ingredient-icon">🍚</div>
+            <span>大米</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="面粉">
+            <div class="ingredient-icon">🍜</div>
+            <span>面粉</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="糯米">
+            <div class="ingredient-icon">🍙</div>
+            <span>糯米</span>
+          </div>
+          <div class="ingredient-card" data-ingredient="玉米">
+            <div class="ingredient-icon">🌽</div>
+            <span>玉米</span>
+          </div>
+        </div>
+
+        <div class="selected-info">
+          已选食材: <span id="selectedIngredients">未选择</span>
+        </div>
+        <button class="next-btn" id="toStep2" disabled>
+          <i class="fas fa-search"></i> 搜索非遗美食
+        </button>
+      </div>
+
+      <div class="content-section hidden" id="step2">
+        <h2><i class="fas fa-utensils"></i> 匹配到的非遗美食</h2>
+        <div class="matched-dishes" id="matchedDishes">
+          <div class="loading-placeholder">
+            <i class="fas fa-spinner fa-spin"></i>
+            <p>正在搜索...</p>
+          </div>
+        </div>
+        <div class="btn-group">
+          <button class="prev-btn" id="toStep1Prev">
+            <i class="fas fa-arrow-left"></i> 重新选择
+          </button>
+          <button class="next-btn" id="toStep3" disabled>
+            <i class="fas fa-video"></i> 观看教程
+          </button>
+        </div>
+      </div>
+
+      <div class="content-section hidden" id="step3">
+        <h2><i class="fas fa-play-circle"></i> 观看教程</h2>
+        <div class="video-section">
+          <div class="video-preview" id="videoPreview">
+            <i class="fas fa-film"></i>
+            <p>选择一道美食开始学习</p>
+          </div>
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="在B站搜索..." readonly />
+            <a href="#" class="search-btn" id="searchBtn" target="_blank">
+              <i class="fas fa-search"></i> 搜索
+            </a>
+          </div>
+        </div>
+        <div class="btn-group">
+          <button class="prev-btn" id="toStep2Prev">
+            <i class="fas fa-arrow-left"></i> 返回选择
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/cook.js"></script>
+  </body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>知识图谱 · 非遗美食</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+    <link rel="stylesheet" href="/css/knowledge.css" />
+  </head>
+
+  <body>
+    <div class="overlay" id="overlay"></div>
+
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="header">
+      <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> 返回</a>
+      <h1>🔗 知识图谱</h1>
+      <p class="subtitle">非遗美食知识网络</p>
+    </div>
+
+    <div class="main-container">
+      <div class="sidebar">
+        <h3>选择非遗美食</h3>
+        <div class="search-box">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="dishSearch" placeholder="搜索美食或民族..." autocomplete="off" />
+          <i class="fas fa-times clear-icon" id="clearSearch"></i>
+        </div>
+        <div class="dish-list" id="dishList"></div>
+
+        <div class="legend">
+          <h4>图例说明</h4>
+          <div class="legend-item"><span class="dot" style="background: #c94a3a"></span> 美食</div>
+          <div class="legend-item"><span class="dot" style="background: #e6c45a"></span> 民族</div>
+          <div class="legend-item"><span class="dot" style="background: #3d8c6a"></span> 地域</div>
+          <div class="legend-item"><span class="dot" style="background: #7cb342"></span> 食材</div>
+          <div class="legend-item"><span class="dot" style="background: #ff7043"></span> 技法</div>
+          <div class="legend-item"><span class="dot" style="background: #ab47bc"></span> 习俗</div>
+          <div class="legend-item"><span class="dot" style="background: #ffca28"></span> 传说</div>
+          <div class="legend-item">
+            <span class="dot" style="background: #5c6bc0"></span> 历史渊源
+          </div>
+        </div>
+      </div>
+
+      <div class="graph-container">
+        <div id="graphChart" class="chart"></div>
+        <div class="graph-tip">💡 点击节点查看详情 · 拖拽缩放 · 双指捏合缩放</div>
+      </div>
+    </div>
+
+    <div class="modal" id="nodeModal">
+      <div class="modal-content">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <h2 id="modalTitle">节点详情</h2>
+        <div class="modal-body">
+          <p class="modal-type" id="modalType"></p>
+          <p class="modal-desc" id="modalDesc"></p>
+          <div class="modal-detail" id="modalDetail"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/js/knowledge.js"></script>
+  </body>
+</html>

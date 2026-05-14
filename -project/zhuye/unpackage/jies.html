@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>非遗美食 · 多彩文化</title>
+
+    <!-- 中文正文字体 + 毛笔标题字体 -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Ma+Shan+Zheng&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/jies.css" />
+  </head>
+
+  <body>
+    <!-- 遮罩层 -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- 汉堡菜单按钮 -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <div class="middle">
+      <!-- 顶部导航 -->
+      <div class="middle-top" id="mobileNav">
+        <nav class="nav">
+          <a href="index.html" class="nav-item">入口</a>
+          <a href="jies.html" class="nav-item">首页</a>
+          <a href="knowledge.html" class="nav-item">知识图谱</a>
+          <a href="qiyuan.html" class="nav-item">起源</a>
+          <a href="long.html" class="nav-item">登录</a>
+        </nav>
+      </div>
+
+      <!-- 轮播图 -->
+      <div class="container">
+        <div id="slide">
+          <div class="item" style="background-image: url('../img/12.png')">
+            <div class="conyent">
+              <div class="name">人间烟火 · 食韵</div>
+              <div class="des">
+                五谷生香，烟火绵长，如非遗美食般醇厚绵长，是岁月与匠心共同酝酿出的民族食韵。
+              </div>
+              <a href="cook.html"><button>了解更多</button></a>
+            </div>
+          </div>
+
+          <div class="item" style="background-image: url('../img/13.png')">
+            <div class="conyent">
+              <div class="name">舌尖美味 · 非遗美食</div>
+              <div class="des">
+                一蒸一熬之间，五谷、风物、百味融于唇齿，沉淀着千年的匠心与文脉。
+              </div>
+              <a href="heping.html"><button>走近非遗</button></a>
+            </div>
+          </div>
+
+          <div class="item" style="background-image: url('../img/14.png')">
+            <div class="conyent">
+              <div class="name">民族风情</div>
+              <div class="des">
+                多民族在此繁衍生息，节庆歌舞与民族特色美食交相辉映，构成独特的文化图景。
+              </div>
+              <a href="https://www.bilibili.com/video/BV17z4y1Q7FN/" target="_blank"
+                ><button>民俗印记</button></a
+              >
+            </div>
+          </div>
+
+          <div class="item" style="background-image: url('../img/15.png')">
+            <div class="conyent">
+              <div class="name">食材故事</div>
+              <div class="des">五谷风物、四时珍味，如同一道道被淬炼与沉淀的人间食卷。</div>
+              <button onclick="window.location.href = 'long.html'">人间食卷</button>
+            </div>
+          </div>
+
+          <div class="item" style="background-image: url('../img/16.png')">
+            <div class="conyent">
+              <div class="name">地域食材特色</div>
+              <div class="des">乡土天然食材，诉说一方风土故事。</div>
+              <a href="localfood.html"><button>地方食材</button></a>
+            </div>
+          </div>
+
+          <div class="item" style="background-image: url('../img/17.png')">
+            <div class="conyent">
+              <div class="name">心意相连</div>
+              <div class="des">
+                民族非遗美食不仅是技艺，更是寄托，是把祝福与思念悄悄烹饪进碗里的温柔。
+              </div>
+              <a href="inheritance.html"><button>非遗传承</button></a>
+            </div>
+          </div>
+        </div>
+        <div class="buttons">
+          <div class="s_buttton s_buttton-left">&lt;</div>
+          <div class="s_buttton s_buttton-right">&gt;</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= 非遗美食艺术模块 ================= -->
+    <div class="paper-cutting">
+      <!-- 视差分隔区1 -->
+      <section class="parallax-section parallax-1">
+        <div class="parallax-bg" data-speed="0.35"></div>
+        <div class="parallax-quote">
+          <blockquote>“食不厌精，脍不厌细，非徒悦口，亦以存古”</blockquote>
+          <cite>—— 袁枚</cite>
+        </div>
+      </section>
+
+      <!-- 历史起源 -->
+      <section class="section history-section" id="history">
+        <div class="section-header">
+          <p class="section-subtitle">HISTORY &amp; ORIGIN</p>
+          <h2 class="section-title">千年传承 · 民族食韵</h2>
+        </div>
+        <div class="history-timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="timeline-year">汉代</div>
+              <h3 class="timeline-title">风物初启・食脉肇源</h3>
+              <p class="timeline-desc">
+                五谷的耕耘为传统食艺筑牢根基。先民以火造物、以法存味，摸索蒸煮腌酿之法，饮食简朴淳厚，已然蕴藏农耕文明的质朴智慧与生活信仰。
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="timeline-year">唐代</div>
+              <h3 class="timeline-title">盛世交融・百味初盛</h3>
+              <p class="timeline-desc">
+                时代的包容拓宽了饮食的边界。匠人以艺融俗、以味通商，融汇南北胡汉风味，膳食日趋精致繁丽，承载盛世气象与礼乐风情。
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="timeline-year">宋代</div>
+              <h3 class="timeline-title">市井繁华・食韵风雅</h3>
+              <p class="timeline-desc">
+                市井的兴盛唤醒了烟火食光。世人以食寄情、以巧精工，点心羹食、四时小食百花齐放，饮食兼具烟火日常与人文雅致。
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="timeline-year">明清</div>
+              <h3 class="timeline-title">集古大成・匠艺定型</h3>
+              <p class="timeline-desc">
+                岁月的沉淀凝练出古法精髓。匠人循古守艺、因地塑味，卤造烘烤、发酵塑形技艺全面成熟，各地风味定格传承，沉淀代代相传的民俗食韵。
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <div class="timeline-year">2022年</div>
+              <h3 class="timeline-title">世界非遗 · 闪耀全球</h3>
+              <p class="timeline-desc">
+                中国传统制茶技艺及其相关习俗正式被联合国教科文组织列入
+                《人类非物质文化遗产代表作名录》，从乡间烟火走向世界舞台，成为中华文化的重要象征之一。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 技艺展示 -->
+      <section class="section craft-section" id="craft">
+        <div class="section-header">
+          <p class="section-subtitle">TRADITIONAL CRAFT</p>
+          <h2 class="section-title">酿一味烟火・承千载食韵</h2>
+        </div>
+        <div class="craft-grid">
+          <div class="craft-card">
+            <div class="craft-card-bg" style="background-image: url('../img/9.jpg')"></div>
+            <div class="craft-card-overlay"></div>
+            <div class="craft-card-content">
+              <div class="craft-card-icon">🍵</div>
+              <h3 class="craft-card-title">非遗点心</h3>
+              <p class="craft-card-desc">
+                以发酵去茶质以外的杂陈为主，保留本真风味。茶汤清透醇厚、回甘悠长，工艺古法传承、节奏严谨，常见于岁时茶礼、待客之道与传统节庆，平淡中见风骨。
+              </p>
+            </div>
+          </div>
+
+          <div class="craft-card">
+            <div class="craft-card-bg" style="background-image: url('../img/8.jpg')"></div>
+            <div class="craft-card-overlay"></div>
+            <div class="craft-card-content">
+              <div class="craft-card-icon">🧧</div>
+              <h3 class="craft-card-title">民间百味</h3>
+              <p class="craft-card-desc">
+                以萃取谷物本味、调和人间烟火为主，留存食材原生肌理。风味醇厚绵长、层次丰富，融汇四时物产与乡土习俗，常见于岁时节庆、日常三餐与民俗宴席，烟火里藏匠心，质朴中蕴温情。
+              </p>
+            </div>
+          </div>
+
+          <div class="craft-card">
+            <div class="craft-card-bg" style="background-image: url('../img/7.jpg')"></div>
+            <div class="craft-card-overlay"></div>
+            <div class="craft-card-content">
+              <div class="craft-card-icon">🌸</div>
+              <h3 class="craft-card-title">美食传承</h3>
+              <p class="craft-card-desc">老味道代代相传，留住舌尖上的记忆与温情</p>
+            </div>
+          </div>
+
+          <div class="craft-card">
+            <div class="craft-card-bg" style="background-image: url('../img/6.png')"></div>
+            <div class="craft-card-overlay"></div>
+            <div class="craft-card-content">
+              <div class="craft-card-icon">❄️</div>
+              <h3 class="craft-card-title">百年手艺</h3>
+              <p class="craft-card-desc">
+                以沿袭古法工序、恪守百年匠艺为主，留存风物本真滋味。口感层次醇厚、风味绵长地道，融汇四时物产与地域民俗，常见于节庆礼俗、日常食膳与世代传承，古朴中藏底蕴，方寸间见匠心。
+              </p>
+            </div>
+          </div>
+
+          <div class="craft-card">
+            <div class="craft-card-bg" style="background-image: url('../img/5.png')"></div>
+            <div class="craft-card-overlay"></div>
+            <div class="craft-card-content">
+              <div class="craft-card-icon">🎨</div>
+              <h3 class="craft-card-title">烟火人间</h3>
+              <p class="craft-card-desc">
+                以萃取四时风物、凝练烟火人间为主，恪守古法手工肌理。风味温润绵长、气韵自然鲜活，融汇乡土人情与岁月食俗，常用于三餐日常、岁时佳节与市井烟火，寻常里藏温情，朴素中见风华。
+              </p>
+            </div>
+          </div>
+
+          <div class="craft-card">
+            <div class="craft-card-bg" style="background-image: url('../img/4.png')"></div>
+            <div class="craft-card-overlay"></div>
+            <div class="craft-card-content">
+              <div class="craft-card-icon">📜</div>
+              <h3 class="craft-card-title">古今结合</h3>
+              <p class="craft-card-desc">
+                以承袭古法精髓、融汇古今匠心为主，延续传统风味内核。食韵新旧相融、格调相得益彰，兼容古法手艺与现代审美，贯穿民俗食礼、日常饮食与时代新风，传承中求新意，守正中焕生机。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 作品画廊 -->
+      <section class="section gallery-section" id="gallery">
+        <div class="section-header">
+          <p class="section-subtitle">ART GALLERY</p>
+          <h2 class="section-title">舌尖风物・食韵千年</h2>
+        </div>
+        <div class="gallery-container">
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="../img2/youcha.jpg" alt="非遗美食示例1" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">油茶</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="../img2/jiemaimian.png" alt="非遗美食示例2" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">芥麦面</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="../img2/bing.png" alt="非遗美食示例3" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">风吹饼</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="../img2/lizu.png" alt="非遗美食示例4" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">黎族白水煮乳猪</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="../img2/sheepFan.png" alt="非遗美食示例5" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">塔吉克族手抓羊肉</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="../img2/shouzhuafan.png" alt="非遗美食示例6" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">脱墨石锅鸡+手抓饭</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="../img2/yangrouchuang.png" alt="非遗美食示例7" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">维吾尔族烤羊肉串</span>
+              </div>
+            </div>
+            <div class="gallery-item">
+              <img src="../img2/布依族花米饭.jpg" alt="非遗美食示例8" />
+              <div class="gallery-item-overlay">
+                <span class="gallery-item-text">布依族花米饭</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 视差分隔区3 -->
+      <section class="parallax-section parallax-3">
+        <div class="parallax-bg" data-speed="0.25"></div>
+        <div class="parallax-quote">
+          <blockquote>“慢着火，少着水，火候足时它自美”</blockquote>
+          <cite>—— 宋·苏东坡</cite>
+        </div>
+      </section>
+    </div>
+    <script src="../js/jies.js"></script>
+  </body>
+</html>

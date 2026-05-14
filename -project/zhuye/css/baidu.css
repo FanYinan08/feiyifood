@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Segoe UI', 'PingFang SC', Roboto, 'Helvetica Neue', sans-serif;
+  background: #f5f7fa;
+}
+
+.container {
+  display: flex;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.sidebar {
+  width: 320px;
+  min-width: 280px;
+  max-width: 400px;
+  background: #fff;
+  border-right: 1px solid #e0e0e0;
+  height: 100vh;
+  overflow-y: auto;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  padding: 20px 15px;
+  background: linear-gradient(135deg, #d63031, #e74c3c);
+  color: #fff;
+  font-size: 18px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.ethnic-list {
+  padding: 10px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.ethnic-item {
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-left: 4px solid transparent;
+}
+
+.ethnic-item:hover {
+  background: #f0f0f0;
+  transform: translateX(4px);
+}
+
+.ethnic-item.active {
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ethnic-name {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+.ethnic-info {
+  font-size: 12px;
+  color: #666;
+}
+
+.main-content {
+  flex: 1;
+  padding: 0;
+  position: relative;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.main-content h1 {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.95);
+  padding: 10px 24px;
+  border-radius: 8px;
+  color: #333;
+  font-size: 20px;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.map-wrapper {
+  width: 100%;
+  height: 100vh;
+}
+
+.ethnic-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.ethnic-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.ethnic-list::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.ethnic-list::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}

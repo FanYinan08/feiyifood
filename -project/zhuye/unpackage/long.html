@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>中国非遗美食文化</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Ma+Shan+Zheng&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../css/long.css" />
+  </head>
+
+  <body>
+    <!-- 返回按钮 -->
+    <a href="index.html" class="back-btn" id="backBtn">
+      <i class="fas fa-arrow-left"></i>
+      <span>返回</span>
+    </a>
+
+    <!-- 美食背景 -->
+    <div class="paper-cut-bg"></div>
+
+    <!-- 民族美食特色 -->
+    <div class="corner-decoration corner-top-left">
+      <svg viewBox="0 0 100 100">
+        <path
+          d="M0,0 L100,0 L100,20 C60,20 20,60 20,100 L0,100 Z M30,30 Q50,50 30,70 Q50,50 70,70 Q50,50 70,30 Q50,50 30,30 Z"
+        />
+      </svg>
+    </div>
+    <div class="corner-decoration corner-top-right">
+      <svg viewBox="0 0 100 100">
+        <path
+          d="M0,0 L100,0 L100,20 C60,20 20,60 20,100 L0,100 Z M30,30 Q50,50 30,70 Q50,50 70,70 Q50,50 70,30 Q50,50 30,30 Z"
+        />
+      </svg>
+    </div>
+    <div class="corner-decoration corner-bottom-left">
+      <svg viewBox="0 0 100 100">
+        <path
+          d="M0,0 L100,0 L100,20 C60,20 20,60 20,100 L0,100 Z M30,30 Q50,50 30,70 Q50,50 70,70 Q50,50 70,30 Q50,50 30,30 Z"
+        />
+      </svg>
+    </div>
+    <div class="corner-decoration corner-bottom-right">
+      <svg viewBox="0 0 100 100">
+        <path
+          d="M0,0 L100,0 L100,20 C60,20 20,60 20,100 L0,100 Z M30,30 Q50,50 30,70 Q50,50 70,70 Q50,50 70,30 Q50,50 30,30 Z"
+        />
+      </svg>
+    </div>
+
+    <!-- 飘落的花瓣 -->
+    <div class="falling-petals">
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+      <div class="petal"></div>
+    </div>
+
+    <!-- 装饰性窗花 -->
+    <div class="window-flower window-flower-1"></div>
+    <div class="window-flower window-flower-2"></div>
+
+    <!-- 主页面内容 -->
+    <div class="main-content">
+      <div class="logo-container">
+        <div class="logo-icon"></div>
+      </div>
+      <h2>中国非遗美食</h2>
+      <p class="subtitle">传承千年的中国非物质文化遗产<br />一食一味，品百位中国</p>
+      <p class="english-subtitle">
+        China's intangible cultural heritage with a thousand-year inheritance
+      </p>
+      <button class="open-modal-btn"><i class="fas fa-door-open"></i>进入非遗美食殿堂</button>
+    </div>
+
+    <!-- 模态框 -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="dahezi">
+        <button class="close-btn" id="closeBtn">&times;</button>
+        <form id="loginForm">
+          <h1>欢迎登录(≧∇≦)ﾉ</h1>
+          <div class="hez1">
+            <input type="text" id="username" required />
+            <label>用户名</label>
+          </div>
+          <div class="hez1">
+            <input type="password" id="password" required />
+            <label>密码</label>
+          </div>
+          <button type="submit" class="btn">登录</button>
+          <div class="form-footer">
+            <p>你居然还没有账号？！<a href="#" id="registerLink">立即注册</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- 注册模态框 -->
+    <div class="modal-overlay" id="registerModalOverlay">
+      <div class="dahezi">
+        <button class="close-btn" id="registerCloseBtn">&times;</button>
+        <form id="registerForm">
+          <h1>用户注册</h1>
+          <div class="hez1">
+            <input type="text" id="regUsername" required />
+            <label>用户名</label>
+          </div>
+          <div class="hez1">
+            <input type="password" id="regPassword" required />
+            <label>密码</label>
+          </div>
+          <div class="hez1">
+            <input type="password" id="regConfirmPassword" required />
+            <label>确认密码</label>
+          </div>
+          <div class="hez1">
+            <input type="email" id="regEmail" />
+            <label>邮箱（选填）</label>
+          </div>
+          <button type="submit" class="btn">注册</button>
+          <div class="form-footer">
+            <p>已有账号？<a href="#" id="loginLink">立即登录</a></p>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- 注册成功消息 -->
+    <div class="success-message" id="registerSuccessMessage">
+      <h3>注册成功！(๑•̀ㅂ•́)و✧</h3>
+      <p>恭喜 <span id="newUsername">尊贵的用户</span> 注册成功！</p>
+      <p>现在可以登录了</p>
+    </div>
+
+    <!-- 登录成功消息 -->
+    <div class="success-message" id="successMessage">
+      <h3>登录成功！</h3>
+      <p>欢迎回来，亲爱的用户(≧∇≦)ﾉ<span id="welcomeUser">admin</span>！</p>
+    </div>
+  </body>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../js/database.js"></script>
+  <script src="../js/long.js"></script>
+</html>
